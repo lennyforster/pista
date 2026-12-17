@@ -1,0 +1,22 @@
+{
+  "poster": 7,
+  "nombre_home": "Instrucciones para aparecer",
+  "credito_home": "Lenny Forster / Ficción / 70’ / En postproducción",
+  "credito_home_celu": "Ficción / 70’ / En postproducción",
+  "titulo": "Instrucciones para aparecer",
+  "ficha": [
+    "Largometraje / Ficción",
+    "Color / 70’",
+    "Dirección: Lenny Forster",
+    "En postproducción"
+  ],
+  "texto": [
+    "Helena, una introvertida poeta y coleccionista de sonidos, escucha algo que nunca había escuchado. Para encontrar la fuente de la señal comienza una incansable búsqueda en la que descubre que el sonido que realmente estaba buscando era el de su propia voz."
+  ],
+  "galerias": [
+    {
+      "columnas": 1,
+      "fotos": "1-28"
+    }
+  ]
+}

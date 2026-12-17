@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Arma el sitio en sitio/.  Uso: python3 armar.py [--previa]
-Proyecto nuevo: contenido/<slug>.json + originales/<slug>/*.jpg (en orden) + originales/00_home/NN_poster.jpg
+Proyecto nuevo: contenido/<slug>.json + originales/<slug>/*.jpg (en orden) + originales/00_home/NN_poster.jpg (NN = campo "poster")
 y sumar el slug a la lista de contenido/sitio.json."""
 import json,os,re,shutil,sys
 from concurrent.futures import ProcessPoolExecutor
@@ -39,7 +39,7 @@ S=json.loads((R/'contenido/sitio.json').read_text()); PR={s:json.loads((R/f'cont
 def url(dest,raiz): return (f'#{dest or "inicio"}' if PREVIA else (raiz+(dest+'/' if dest else '')) or './')
 def cabecera(raiz,act): return f'''<header><div class="caja"><p class="grande"><a href="{url('',raiz)}">{S['titulo']}</a></p><a href="{url('info',raiz)}"{' aria-current="page"' if act=='info' else ''}>Info/Contacto</a></div></header>'''
 def home(raiz):
-    ps=''.join(f'<figure class="sube"><a class="foto" href="{url(s,raiz)}" aria-label="{h(p["nombre_home"])}">{foto("00_home",i,raiz,"(max-width:767px) 82vw, 21vw","Póster de "+p["nombre_home"],i<4)}</a><figcaption class="num">{i}</figcaption></figure>' for i,(s,p) in enumerate(PR.items(),1))
+    ps=''.join(f'<figure class="sube"><a class="foto" href="{url(s,raiz)}" aria-label="{h(p["nombre_home"])}">{foto("00_home",p["poster"],raiz,"(max-width:767px) 82vw, 21vw","Póster de "+p["nombre_home"],i<4)}</a><figcaption class="num">{i}</figcaption></figure>' for i,(s,p) in enumerate(PR.items(),1))
     li=''.join(f'<li><span>{i}. <a href="{url(s,raiz)}">'+(f'<span class="compu">{h(p["nombre_home"])}</span><span class="celu">{h(p["nombre_home_celu"])}</span>' if 'nombre_home_celu' in p else h(p['nombre_home']))+f'</a></span><span class="credito compu">{h(p["credito_home"])}</span><span class="celu"> / {h(p["credito_home_celu"])}</span></li>' for i,(s,p) in enumerate(PR.items(),1))
     return f'<main class="home"><div class="caja"><h1 class="catalogo">Catálogo</h1><div class="posters">{ps}</div><ol class="lista">{li}</ol></div></main>'
 def info(raiz):
@@ -78,7 +78,7 @@ if __name__=='__main__':
         for f in d.glob('*.webp'):
             if not PREVIA or int(f.stem.split('-')[1])<=2560: os.link(f,SAL/'imagenes'/d.name/f.name)
     paginas={'':(home,S['titulo'],S['descripcion']),'info':(info,'Info/Contacto — PISTA',S['info'][0])}
-    for s,p in PR.items(): paginas[s]=(lambda r,s=s:proyecto(s,r),p['titulo'].replace('\n',' ')+' — PISTA',p['texto'][0])
+    for s,p in PR.items(): paginas[s]=(lambda r,s=s:proyecto(s,r),p['titulo'].replace('\n',' ')+' — PISTA',(p['texto'] or [p['titulo']])[0])
     if PREVIA:
         c=''.join(f'<section data-v="{k or "inicio"}" data-t="{h(t)}"{" hidden" if k else ""}>{cabecera("",k)}{f("")}</section>' for k,(f,t,_) in paginas.items())
         ruta='''<script>(()=>{const v=[...document.querySelectorAll('section')],f=()=>{const n=location.hash.slice(1)||'inicio',a=v.find(s=>s.dataset.v===n)||v[0];v.forEach(s=>s.hidden=s!==a);document.querySelector('dialog[open]')?.close();scrollTo(0,0)};addEventListener('hashchange',f);f()})()</script>'''
