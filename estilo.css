@@ -75,3 +75,6 @@ body:has(dialog[open]){overflow:hidden}
  .grande{width:100%;margin-left:0}
  dialog img{padding:12px 12px 0}.mandos{padding:6px 16px 10px}
 }
+
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.oculto+.posters{margin-top:calc(1.5*var(--l))}
