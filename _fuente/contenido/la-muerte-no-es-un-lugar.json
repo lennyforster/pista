@@ -1,0 +1,22 @@
+{
+  "nombre_home": "La muerte no es un lugar (al que se puede volver)",
+  "nombre_home_celu": "La muerte no es un lugar",
+  "credito_home": "Helena Insinger / Documental / 13’ / 2024",
+  "credito_home_celu": "Documental / 13’ / 2024",
+  "titulo": "La muerte no es un lugar\n(al que se puede volver)",
+  "ficha": [
+    "Cortometraje / Documental",
+    "Color / Digital / 13’",
+    "Dirección: Helena Insinger"
+  ],
+  "texto": [
+    "A diez años de la muerte de su amiga Lola, la realizadora busca una forma de medir el tiempo. A través de las imágenes traza un mapa del presente con los ecos del pasado: un árbol, un vestido, un grupo de amigas."
+  ],
+  "galerias": [
+    {
+      "columnas": 1,
+      "fotos": "1-13"
+    }
+  ],
+  "lineas_antes_de_volver": 8
+}

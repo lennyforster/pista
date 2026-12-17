@@ -1,0 +1,27 @@
+{
+  "nombre_home": "3 minutos de futuro",
+  "credito_home": "Lenny Forster y Helena Insinger / WIP",
+  "credito_home_celu": "Ficción / Work in progress",
+  "titulo": "3 minutos de futuro (wip)",
+  "ficha": [
+    "Cortometraje / Ficción",
+    "Color / Digital y super 8",
+    "Dirección: Lenny Forster y Helena Insinger",
+    "Work in progress"
+  ],
+  "texto": [
+    "Una historia de amor, una búsqueda, un tesoro."
+  ],
+  "galerias": [
+    {
+      "columnas": 2,
+      "fotos": "1-16"
+    },
+    {
+      "columnas": 1,
+      "fotos": "17-35",
+      "separacion": "ancha"
+    }
+  ],
+  "lineas_antes_de_volver": 5
+}

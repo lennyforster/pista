@@ -1,0 +1,31 @@
+{
+  "nombre_home": "Forello Verdi",
+  "credito_home": "Lenny Forster / Ficción musical / 90’ / 2023",
+  "credito_home_celu": "Musical / Ficción / 90’ / 2023",
+  "titulo": "Forello Verdi (2023)",
+  "ficha": [
+    "Live set / Ficción",
+    "Color / Digital / 90’",
+    "Dirección: Lenny Forster"
+  ],
+  "texto": [
+    "Forello Verdi es un proyecto interdisciplinario que comienza por el registro y ficcionalización del emblématico Teatro Verdi de La Boca y concluye un año más tarde con un evento gratuito, en el mismo teatro, donde se proyectó lo registrado y atendieron cerca de 200 personas.",
+    "El producto audiovisual creado se trata del registro de un set de música electrónica interpretado por el grupo Forello, con la particularidad de que el mismo es intercalado con la aventura ficcional de un único misterioso personaje.",
+    "Se propone poner en valor y resiginifcar un icónico espacio de la ciudad, a la vez que generar una activación cultural inmersiva en un barrio usualmente alienado del recorrido hegemónico cultural porteño.",
+    "Sinopsis:",
+    "El teatro va a hospedar las transformaciones y la música va a motorizarlas. Acá no hay respuestas claras que buscar, solo las verdades ocultas detrás del velo de la ignorancia. Correr. Correr como si vos mismo te estuvieses persiguiendo. Como si esa persona que estás buscando no vaya a estar más cuando llegues. Explorar tu propia casa como si cada grieta de cada pared fuese la culpable de toda tu desdicha y la responsable de tu latente alegría.\nNo hay mejor final que los aplausos, no hay túneles sin recuerdos, no quedan piedras sin girar. Por algún motivo llegaste hasta acá y por eso estás agradecido."
+  ],
+  "video": {
+    "tipo": "youtube",
+    "id": "RhlZXLSJQCQ",
+    "ancho": 200,
+    "alto": 113,
+    "titulo": "Forello Verdi | Forello live set @ Teatro Verdi"
+  },
+  "galerias": [
+    {
+      "columnas": 1,
+      "fotos": "1-12"
+    }
+  ]
+}
