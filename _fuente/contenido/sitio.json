@@ -8,14 +8,16 @@
   ],
   "proyectos": [
     "instrucciones-para-aparecer",
-    "la-casa-enfrente",
-    "fin-de-temporada",
-    "el-pliegue",
-    "vivir-la-vida-x2",
-    "3-minutos-de-futuro",
-    "la-muerte-no-es-un-lugar",
-    "forello-verdi",
+    "actiongay",
     "las-chicas-del-galpon",
-    "actiongay"
+    "3-minutos-de-futuro",
+    "el-pliegue",
+    "fin-de-temporada",
+    "la-casa-enfrente",
+    "la-muerte-no-es-un-lugar",
+    "vivir-la-vida-x2"
+  ],
+  "ocultos": [
+    "forello-verdi"
   ]
 }
