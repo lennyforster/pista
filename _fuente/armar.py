@@ -72,7 +72,7 @@ def proyecto(s,raiz):
 <div class="galeria{redonda(p)}">{''.join(out)}</div><footer class="pie"><span>siguiente: <a href="{url(sig,raiz)}">#{ks.index(sig)+1} {h(PR[sig]['nombre'])}</a></span>{vol}</footer></main>'''
 VISOR='<dialog aria-label="Visor de fotos"><img alt=""><div class="mandos"><button class="anterior" type="button">anterior</button><span class="cuenta" aria-live="polite"></span><button class="siguiente" type="button">siguiente</button><button class="cerrar" type="button">cerrar</button></div></dialog>'
 def doc(cuerpo,tit,desc,raiz,extra=''): return f'''<!DOCTYPE html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(tit)}</title><meta name="description" content="{h(desc)}"><meta property="og:title" content="{h(tit)}"><meta property="og:description" content="{h(desc)}"><meta name="theme-color" content="#e6e6e6"><link rel="icon" type="image/png" href="{raiz}favicon.png"><link rel="stylesheet" href="{raiz}estilo.css{V}">{extra}</head>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(tit)}</title><meta name="description" content="{h(desc)}"><meta property="og:title" content="{h(tit)}"><meta property="og:description" content="{h(desc)}"><meta name="theme-color" content="#e6e6e6"><link rel="icon" href="{raiz}favicon.ico?v=2" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="{raiz}favicon.png?v=2"><link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png?v=2"><link rel="stylesheet" href="{raiz}estilo.css{V}">{extra}</head>
 <body>
 {cuerpo}
 {VISOR}
@@ -82,8 +82,6 @@ if __name__=='__main__':
     tareas=[(f,d.name) for d in sorted(ORIG.iterdir()) if d.is_dir() for f in sorted(d.iterdir()) if f.suffix.lower() in('.jpg','.jpeg','.png')]
     with ProcessPoolExecutor(2) as ex: list(ex.map(convertir,tareas))
     shutil.rmtree(SAL,ignore_errors=True); shutil.copytree(R/'estatico',SAL)
-    from PIL import Image
-    n=IMG/'00_info/01-800.webp'; Image.open(n).resize((96,96),Image.LANCZOS).save(SAL/'favicon.png')
     for d in IMG.iterdir():
         (SAL/'imagenes'/d.name).mkdir(parents=True,exist_ok=True)
         for f in d.glob('*.webp'):
