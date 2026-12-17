@@ -1,0 +1,48 @@
+{
+  "poster": 12,
+  "nombre": "ActionGay: la película",
+  "estado": "en desarrollo",
+  "genero": "ficción",
+  "datos": {
+    "tipo": "largometraje",
+    "formato": "ficción",
+    "duración": "100’",
+    "dirección": "Lenny Forster"
+  },
+  "texto": [
+    "Dos amigos con situaciones familiares asfixiantes se endeudan con un peligroso barra brava para comprar un lote de cartas eróticas gay, revenderlas y por fin independizarse. Entre changas, estafas, trampas y aventuras, descubren que ser libres no significa simplemente irse de casa, sino animarse a decidir quiénes quieren ser."
+  ],
+  "secciones": [
+    {
+      "titulo": "storyline",
+      "texto": [
+        "Dos amigos con situaciones familiares asfixiantes se endeudan con un peligroso barra brava para comprar un lote de cartas eróticas gay, revenderlas y por fin independizarse. Entre changas, estafas, trampas y aventuras, descubren que ser libres no significa simplemente irse de casa, sino animarse a decidir quiénes quieren ser."
+      ]
+    },
+    {
+      "titulo": "sinopsis",
+      "texto": [
+        "MARCO (18) intenta entender su sexualidad mientras vive con HUGO, su padre viudo y un poco homofóbico. Junto a su mejor amigo PACO (21), un ambicioso buscavidas, descubre una extraña publicidad del 2001: ActionGay, un juego de cartas homoeróticas. Convencidos de que hoy serían un éxito y desesperados por independizarse, deciden pedirle un préstamo a MAGNETO, un peligroso barra brava de Boca Juniors, para comprar un lote y revenderlo.",
+        "Recorren sexshops y boliches gay, pero nadie las compra. Con la final de la Libertadores como límite para saldar la deuda, empiezan a hacer cualquier cosa para recuperar el dinero: colgar pasacalles, modelar desnudos y donar semen, entre otras.",
+        "La noche del partido definitorio, deciden estafar a un comprador que quiere todo su stock. Paco encara la venta solo mientras Marco, motivado por las cartas y un actor porno veterano, se encuentra con un chico por primera vez. Justo cuando la estafa es descubierta, el orgasmo de Marco hace estallar un apagón en toda la ciudad que permite a Paco escapar. Cuando vuelve la luz, la publicidad de ActionGay invade los televisores de la ciudad. Magneto, aprovechando el furor mediático, roba las cartas como forma de pago.",
+        "Marco y Paco terminan con los bolsillos vacíos, pero parados en una ciudad que ahora sienten suya: Paco accede al éxito que siempre buscó y Marco logra hacer las paces con su padre y consigo mismo."
+      ]
+    },
+    {
+      "titulo": "carta del director",
+      "texto": [
+        "“ActionGay: la película” y yo nacimos en el mismo año: 2001. Cuando mi papá se quedó sin trabajo en plena crisis, empezó a inventarse nuevas formas de subsistir y sacar a nuestra familia adelante. Una de las ideas que tuvo fue crear el ActionGay, un juego de cartas homoerótico. Convencido de que sería un éxito, sacó las fotos, diseñó el juego y mandó a imprimir miles de mazos con los ahorros que le quedaban. Para su sorpresa, el ActionGay terminó siendo un fracaso rotundo, pero las cajas nunca se fueron: crecí con ese remanente dando vueltas por casa, una herencia rara que nunca terminé de entender qué hacía ahí.",
+        "Con los años me tocó enfrentar mis propias crisis, las del país, que siempre vuelven, y los vaivenes de mi sexualidad, que tardé en habitar, por lo que salir a vender las cartas resultó algo natural. También fracasé. Pero en ese fracaso entendí que tenía entre manos algo más grande que un juego: una historia sobre heredar la crisis y sobre el deseo al mismo tiempo; sobre esa costumbre tan nuestra de salir adelante sea como sea, de apostar todo a una idea imposible, de imaginarnos futuros mejores que los presentes que habitamos.",
+        "Esa revelación fue el empujón para soltar lo biográfico y dejar que la ficción se haga cargo del resto. Me di cuenta de que esta es una historia que solo puede ser contada a través de la aventura, desde el caos que generan las crisis económicas y personales, y desde el punto de vista de una juventud que tiene que arreglárselas sola.",
+        "La Buenos Aires del 2023 en la que transcurre esta película no es exactamente la que conocimos: es más colorida, más intensa, teñida de elementos que la acercan al año en el que fueron creadas las cartas, lo que realza la naturaleza cíclica de nuestro país.",
+        "Es una historia en permanente movimiento, que no afloja nunca, que le huye al cinismo y a la solemnidad y abraza la esperanza y el optimismo.",
+        "Cartas, changas, fiestas, apagones, peces, pasacalles, torneos de metegol y la inagotable energía juvenil son el motor que lleva adelante esta película en la que dos chicos como yo intentan, por primera vez, construir una vida que puedan llamar propia."
+      ]
+    }
+  ],
+  "fotos": [
+    {
+      "fotos": "1"
+    }
+  ]
+}

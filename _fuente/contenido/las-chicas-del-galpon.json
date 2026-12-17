@@ -1,0 +1,27 @@
+{
+  "poster": 11,
+  "nombre": "Las chicas del galpón",
+  "estado": "en postproducción",
+  "genero": "documental",
+  "datos": {
+    "tipo": "largometraje",
+    "formato": "documental, digital, color",
+    "duración": "85’",
+    "dirección": "Fernanda Ciccolella e Ileana Ratinoff"
+  },
+  "texto": [
+    "Este documental actualmente en postproducción tiene como objetivo visibilizar a las primeras diseñadoras del país egresadas de la universidad de UNCUYO, Mendoza. Recibió el premio INCAA a Documentales Digitales y se prevé su estreno a fines del 2027."
+  ],
+  "fotos": [
+    {
+      "fotos": "1-6"
+    },
+    {
+      "fotos": "7-30",
+      "columnas": 6
+    },
+    {
+      "fotos": "31-61"
+    }
+  ]
+}
