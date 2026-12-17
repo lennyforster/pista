@@ -35,6 +35,9 @@ def foto(base,n,raiz,sizes,alt,urgente=False):
     m=json.loads((IMG/base/f'{n:02d}.json').read_text()); u=lambda w:f'{raiz}imagenes/{base}/{n:02d}-{w}.webp'
     ws=[w for w in m['anchos'] if not PREVIA or w<=2560]
     return f'<img src="{u(ws[min(1,len(ws)-1)])}" srcset="{", ".join(f"{u(w)} {w}w" for w in ws)}" sizes="{sizes}" width="{m["w"]}" height="{m["h"]}" alt="{h(alt)}"'+(' fetchpriority="high"' if urgente else ' loading="lazy"')+' decoding="async">'
+import hashlib
+# versión de estilos y script: cambia sola al editarlos, así nadie ve estilos viejos guardados
+V='?v='+hashlib.md5((R/'estatico/estilo.css').read_bytes()+(R/'estatico/sitio.js').read_bytes()).hexdigest()[:8]
 S=json.loads((R/'contenido/sitio.json').read_text()); PR={s:json.loads((R/f'contenido/{s}.json').read_text()) for s in S['proyectos']}
 def url(dest,raiz): return (f'#{dest or "inicio"}' if PREVIA else (raiz+(dest+'/' if dest else '')) or './')
 def cabeza(raiz,act=''):
@@ -69,11 +72,11 @@ def proyecto(s,raiz):
 <div class="galeria{redonda(p)}">{''.join(out)}</div><footer class="pie"><span>siguiente: <a href="{url(sig,raiz)}">#{ks.index(sig)+1} {h(PR[sig]['nombre'])}</a></span>{vol}</footer></main>'''
 VISOR='<dialog aria-label="Visor de fotos"><img alt=""><div class="mandos"><button class="anterior" type="button">anterior</button><span class="cuenta" aria-live="polite"></span><button class="siguiente" type="button">siguiente</button><button class="cerrar" type="button">cerrar</button></div></dialog>'
 def doc(cuerpo,tit,desc,raiz,extra=''): return f'''<!DOCTYPE html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(tit)}</title><meta name="description" content="{h(desc)}"><meta property="og:title" content="{h(tit)}"><meta property="og:description" content="{h(desc)}"><meta name="theme-color" content="#e6e6e6"><link rel="icon" type="image/png" href="{raiz}favicon.png"><link rel="stylesheet" href="{raiz}estilo.css">{extra}</head>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(tit)}</title><meta name="description" content="{h(desc)}"><meta property="og:title" content="{h(tit)}"><meta property="og:description" content="{h(desc)}"><meta name="theme-color" content="#e6e6e6"><link rel="icon" type="image/png" href="{raiz}favicon.png"><link rel="stylesheet" href="{raiz}estilo.css{V}">{extra}</head>
 <body>
 {cuerpo}
 {VISOR}
-<script src="{raiz}sitio.js"></script></body></html>
+<script src="{raiz}sitio.js{V}"></script></body></html>
 '''
 if __name__=='__main__':
     tareas=[(f,d.name) for d in sorted(ORIG.iterdir()) if d.is_dir() for f in sorted(d.iterdir()) if f.suffix.lower() in('.jpg','.jpeg','.png')]
