@@ -6,9 +6,12 @@
   "datos": {
     "tipo": "cortometraje",
     "formato": "documental, archivo y ficción",
+    "duración": "15’",
     "dirección": "Lenny Forster"
   },
-  "texto": [],
+  "texto": [
+    "La casa enfrente de mi casa está abandonada. Lleva treinta años vacía, pero su fachada recibe una atención obsesiva: cualquier marca o inscripción es rápidamente cubierta de pintura gris. Intrigado por descubrir quién está detrás del rodillo, comienzo una investigación que pronto deja de tratarse de una sola casa y empieza a revelar los cambios silenciosos que atraviesa San Telmo."
+  ],
   "puntas_redondas": true,
   "fotos": [
     {
@@ -23,7 +26,11 @@
       "columnas": 2
     },
     {
-      "fotos": "11-21,27",
+      "fotos": "5-10",
+      "columnas": 3
+    },
+    {
+      "fotos": "11-20,27,22",
       "columnas": 3
     },
     {
