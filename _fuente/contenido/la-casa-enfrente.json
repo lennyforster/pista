@@ -27,11 +27,8 @@
       "columnas": 3
     },
     {
-      "fotos": "23,21",
-      "grande": true
-    },
-    {
-      "fotos": "28"
+      "fotos": "21,23",
+      "columnas": 2
     }
   ]
 }
