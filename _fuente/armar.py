@@ -48,7 +48,7 @@ def poster(p,i,raiz):
 def redonda(p): return ' redonda' if p.get('puntas_redondas') else ''
 def home(raiz):
     ps=''.join(f'<figure><a href="{url(s,raiz)}"><span class="marco{redonda(p) if isinstance(p["poster"],str) else ""}">{poster(p,i,raiz)}</span><figcaption><span class="gris">#{i}</span>  {h(p["nombre"])}</figcaption></a></figure>' for i,(s,p) in enumerate(PR.items(),1))
-    li=''.join(f'<li><a href="{url(s,raiz)}"><span>#{i}</span><span>{h(p["nombre"])}</span><span class="gris">{h(p["datos"]["dirección"])}</span><span class="gris">{h(p["genero"])}, {h(p["estado"])}</span><span class="dur">{h(p["datos"].get("duración",""))}</span></a></li>' for i,(s,p) in enumerate(PR.items(),1))
+    li=''.join(f'<li><a href="{url(s,raiz)}"><span>#{i}</span><span>{h(p["nombre"])}</span><span class="gris">{h(p["datos"]["dirección"])}</span><span class="gris">{h(", ".join(x for x in (p["genero"],p["estado"]) if x))}</span><span class="dur">{h(p["datos"].get("duración",""))}</span></a></li>' for i,(s,p) in enumerate(PR.items(),1))
     return f'''{cabeza(raiz)}<main><h1 class="centro">catálogo de {len(PR)} proyectos</h1><div class="posters">{ps}</div><ol class="lista">{li}</ol></main>'''
 def info(raiz):
     return f'''{cabeza(raiz,'info')}<main class="ficha"><div><h1 class="rojo">pista, entidad creativa</h1><dl class="datos mail"><dt>mail</dt><dd><a href="mailto:{S["email"]}">{S["email"]}</a></dd></dl></div><div class="prosa">{''.join(f'<p>{h(x)}</p>' for x in S["info"])}<p><a href="{url('',raiz)}">volver al catálogo</a></p></div></main>'''
@@ -67,7 +67,7 @@ def proyecto(s,raiz):
         out.append(f'<div class="fotos c{k}{" grande" if gr else ""}">{x}</div>')
     sin=f'''<h2>{'sobre el proyecto' if s=='forello-verdi' else 'sinopsis'}</h2><br>{''.join(f'<p>{h(x)}</p>' for x in p['texto'])}''' if p['texto'] else ''
     vol=f'<a href="{url("",raiz)}">volver al catálogo</a>'
-    return f'''{cabeza(raiz)}<main><div class="ficha"><div><p>proyecto #{n}</p><h1 class="rojo">{h(p['nombre'])}</h1><p class="gris">{h(p['estado'])}</p>
+    return f'''{cabeza(raiz)}<main><div class="ficha"><div><p>proyecto #{n}</p><h1 class="rojo">{h(p['nombre'])}</h1>{f'<p class="gris">{h(p["estado"])}</p>' if p['estado'] else ''}
 <dl class="datos">{''.join(f'<dt>{h(k)}</dt><dd>{h(x)}</dd>' for k,x in p['datos'].items())}</dl></div><div class="prosa">{sin}<p class="volver">{vol}</p></div></div>
 <div class="galeria{redonda(p)}">{''.join(out)}</div><footer class="pie"><span>siguiente: <a href="{url(sig,raiz)}">#{ks.index(sig)+1} {h(PR[sig]['nombre'])}</a></span>{vol}</footer></main>'''
 VISOR='<dialog aria-label="Visor de fotos"><img alt=""><div class="mandos"><button class="anterior" type="button">anterior</button><span class="cuenta" aria-live="polite"></span><button class="siguiente" type="button">siguiente</button><button class="cerrar" type="button">cerrar</button></div></dialog>'
