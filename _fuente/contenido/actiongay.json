@@ -42,7 +42,12 @@
   ],
   "fotos": [
     {
-      "fotos": "1"
+      "fotos": "1-3",
+      "columnas": 3
+    },
+    {
+      "fotos": "4-9",
+      "columnas": 2
     }
   ]
 }
