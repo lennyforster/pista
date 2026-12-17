@@ -1,14 +1,14 @@
 {
   "poster": 3,
-  "nombre_home": "Vivir la vida x2",
-  "credito_home": "Julián Barraza / Documental / 31’ / 2023",
-  "credito_home_celu": "Documental / 31’ / 2023",
-  "titulo": "Vivir la vida x2 (2023)",
-  "ficha": [
-    "Cortometraje / Documental",
-    "Color / Digital / 31’",
-    "Dirección: Julián Barraza"
-  ],
+  "nombre": "Vivir la vida x2",
+  "estado": "2023",
+  "genero": "documental",
+  "datos": {
+    "tipo": "cortometraje, documental",
+    "formato": "color, digital",
+    "duración": "31’",
+    "dirección": "Julián Barraza"
+  },
   "texto": [
     "Documental que registra el experimento al cual se somete el director durante 3 meses. Consiste en duplicar la velocidad de su vida con el fin de obtener el doble de productividad mientras expone sus ansiedades junto a distintos personajes que lo acompañan y ayudan a reflexionar en las distintas etapas del experimento."
   ],
@@ -19,9 +19,8 @@
     "alto": 1013,
     "titulo": "Vivir la vida x2 (Life at 2x)"
   },
-  "galerias": [
+  "fotos": [
     {
-      "columnas": 1,
       "fotos": "1-9"
     }
   ]

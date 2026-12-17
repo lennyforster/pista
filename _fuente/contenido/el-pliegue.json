@@ -1,24 +1,20 @@
 {
   "poster": 2,
-  "nombre_home": "El pliegue",
-  "credito_home": "Lenny Forster / Ficción / 15’ / 2024",
-  "credito_home_celu": "Ficción / 15’ / 2024",
-  "titulo": "El Pliegue (2024)",
-  "ficha": [
-    "Cortometraje / Ficción",
-    "Color / Digital / 15’",
-    "Dirección: Lenny Forster",
-    "Por estrenar"
-  ],
+  "nombre": "El pliegue",
+  "estado": "2024, por estrenar",
+  "genero": "ficción",
+  "datos": {
+    "tipo": "cortometraje, ficción",
+    "formato": "color, digital",
+    "duración": "15’",
+    "dirección": "Lenny Forster"
+  },
   "texto": [
     "Mientras Joaquín prepara su debut en vivo como bandoneonista, una inesperada aparición hará que nada vuelva a ser lo que era antes."
   ],
-  "galerias": [
+  "fotos": [
     {
-      "columnas": 1,
-      "fotos": "1-19",
-      "columnas_celu": 6,
-      "fotos_celu": "1-6,8,9,20,10,11,13,14,15,12,16,17,18,21,19"
+      "fotos": "1-19"
     }
   ]
 }

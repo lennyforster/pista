@@ -1,21 +1,19 @@
 {
   "poster": 1,
-  "nombre_home": "Fin de temporada",
-  "credito_home": "Lenny Forster y Helena Insinger / Ficción / 15’ / 2024",
-  "credito_home_celu": "Ficción / 15’ / 2024",
-  "titulo": "Fin de Temporada (2024)",
-  "ficha": [
-    "Cortometraje / Ficción",
-    "Color / Digital / 15’",
-    "Dirección: Lenny Forster y Helena Insinger",
-    "Por estrenar"
-  ],
+  "nombre": "Fin de temporada",
+  "estado": "2024, por estrenar",
+  "genero": "ficción",
+  "datos": {
+    "tipo": "cortometraje, ficción",
+    "formato": "color, digital",
+    "duración": "15’",
+    "dirección": "Lenny Forster y Helena Insinger"
+  },
   "texto": [
     "En el fin de la temporada las olas del mar rompen en las costas de los sueños. Ahora los paisajes están solamente habitados por dos personas que se encuentran en el límite del sueño y la vigilia."
   ],
-  "galerias": [
+  "fotos": [
     {
-      "columnas": 1,
       "fotos": "1-18"
     }
   ]

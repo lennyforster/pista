@@ -1,0 +1,37 @@
+{
+  "poster": "la-casa-enfrente/26",
+  "nombre": "La casa enfrente de mi casa",
+  "estado": "en proceso",
+  "genero": "documental, archivo y ficción",
+  "datos": {
+    "tipo": "cortometraje",
+    "formato": "documental, archivo y ficción",
+    "dirección": "Lenny Forster"
+  },
+  "texto": [],
+  "puntas_redondas": true,
+  "fotos": [
+    {
+      "fotos": "26"
+    },
+    {
+      "fotos": "24,25",
+      "columnas": 2
+    },
+    {
+      "fotos": "1-4",
+      "columnas": 2
+    },
+    {
+      "fotos": "11-21,27",
+      "columnas": 3
+    },
+    {
+      "fotos": "23,21",
+      "grande": true
+    },
+    {
+      "fotos": "28"
+    }
+  ]
+}
