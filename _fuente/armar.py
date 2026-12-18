@@ -66,7 +66,7 @@ def proyecto(s,raiz):
             c+=1; x+=f'<button class="foto" type="button" aria-label="ampliar fotograma {c}">{foto(s,m,raiz,"94vw" if gr else f"(max-width:700px) {94//min(k,2)}vw, (max-width:1300px) {90//k}vw, {1180//k}px",p["nombre"]+", fotograma "+str(c),c==1 and not v)}</button>'
         out.append(f'<div class="fotos c{k}{" grande" if gr else ""}">{x}</div>')
     if p.get('secciones'):
-        sin='<br><br>'.join(f'<h2>{h(z["titulo"])}</h2><br>'+''.join(f'<p>{h(x)}</p>' for x in z['texto']) for z in p['secciones'])
+        sin='<br><br>'.join((f'<h2>{h(z["titulo"])}</h2><br>' if z['titulo'] else '')+''.join(f'<p>{h(x)}</p>' for x in z['texto']) for z in p['secciones'])
     else: sin=f'''<h2>{'sobre el proyecto' if s=='forello-verdi' else 'sinopsis'}</h2><br>{''.join(f'<p>{h(x)}</p>' for x in p['texto'])}''' if p['texto'] else ''
     vol=f'<a href="{url("",raiz)}">volver al catálogo</a>'
     return f'''{cabeza(raiz)}<main><div class="ficha"><div><p>proyecto #{n}</p><h1 class="rojo">{h(p['nombre'])}</h1>{f'<p class="gris">{h(p["estado"])}</p>' if p['estado'] else ''}
