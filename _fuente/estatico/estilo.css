@@ -36,7 +36,7 @@ body:has(.posters){--max:1500px}
 
 /* datos: etiqueta y valor */
 .ficha{display:grid;grid-template-columns:5fr 7fr;column-gap:4ch;align-items:start;margin-top:calc(3*var(--l))}
-.datos{display:grid;grid-template-columns:12ch minmax(0,1fr);margin-top:var(--l)}
+.datos{display:grid;grid-template-columns:12ch minmax(0,1fr);column-gap:2ch;margin-top:var(--l)}
 .datos dt{color:var(--gris)}.datos dd{overflow-wrap:anywhere}
 .datos.mail{grid-template-columns:6ch minmax(0,1fr)}
 .prosa p{white-space:pre-line;max-width:72ch}
