@@ -57,14 +57,15 @@ def proyecto(s,raiz):
     if v:=p.get('video'):
         if PREVIA: cont=f'<a href="{"https://vimeo.com/" if v["tipo"]=="vimeo" else "https://youtu.be/"}{v["id"]}" target="_blank" rel="noopener" style="position:absolute;inset:0;display:grid;place-items:center;color:#e6e6e6;text-align:center;padding:1em">ver video: {h(v["titulo"])}</a>'
         else:
-            src=f'https://player.vimeo.com/video/{v["id"]}?portrait=0' if v['tipo']=='vimeo' else f'https://www.youtube-nocookie.com/embed/{v["id"]}?rel=0'
+            src=f'https://player.vimeo.com/video/{v["id"]}?'+(f'h={v["h"]}&' if v.get('h') else '')+'portrait=0' if v['tipo']=='vimeo' else f'https://www.youtube-nocookie.com/embed/{v["id"]}?rel=0'
             cont=f'<iframe src="{src}" title="{h(v["titulo"])}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
         out.append(f'<div class="video" style="aspect-ratio:{v["ancho"]}/{v["alto"]}">{cont}</div>')
     for g in p['fotos']:
-        k=g.get('columnas',1); gr=g.get('grande'); x=''
+        k=g.get('columnas',1); gr=g.get('grande'); fija=g.get('fija'); x=''
         for m in lista(g['fotos']):
+            if fija: x+=f'<div class="fija">{foto(s,m,raiz,f"(max-width:700px) 32vw, {1180//k}px",p["nombre"]+", cartel",False)}</div>'; continue
             c+=1; x+=f'<button class="foto" type="button" aria-label="ampliar fotograma {c}">{foto(s,m,raiz,"94vw" if gr else f"(max-width:700px) {94//min(k,2)}vw, (max-width:1300px) {90//k}vw, {1180//k}px",p["nombre"]+", fotograma "+str(c),c==1 and not v)}</button>'
-        out.append(f'<div class="fotos c{k}{" grande" if gr else ""}">{x}</div>')
+        out.append(f'<div class="fotos c{k}{" grande" if gr else ""}{" pegadas" if fija else ""}">{x}</div>')
     if p.get('secciones'):
         sin='<br><br>'.join((f'<h2>{h(z["titulo"])}</h2><br>' if z['titulo'] else '')+''.join(f'<p>{h(x)}</p>' for x in z['texto']) for z in p['secciones'])
     else: sin=f'''<h2>{'sobre el proyecto' if s=='forello-verdi' else 'sinopsis'}</h2><br>{''.join(f'<p>{h(x)}</p>' for x in p['texto'])}''' if p['texto'] else ''

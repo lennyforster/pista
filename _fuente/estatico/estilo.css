@@ -44,7 +44,7 @@ body:has(.posters){--max:1500px}
 
 .galeria{margin-top:calc(2*var(--l));display:grid;gap:16px}
 .fotos{display:grid;gap:16px}
-.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c6{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c6{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.fotos.pegadas{gap:0}.fija img{display:block;width:100%}
 .grande{width:94vw;margin-left:calc(50% - 47vw);gap:16px}
 .foto{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit}
 /* los frames con puntas redondeadas traen las esquinas en negro: se recortan */
@@ -71,7 +71,7 @@ body:has(dialog[open]){overflow:hidden}
  .ficha{grid-template-columns:minmax(0,1fr);row-gap:calc(2*var(--l));margin-top:calc(2*var(--l))}
  .lista a{grid-template-columns:3ch minmax(0,1fr) auto;padding:3px 0}
  .lista a .gris{grid-column:2/-1}.lista .dur{grid-column:3;grid-row:1}
- .galeria,.fotos,.grande{gap:8px}.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.c6{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .galeria,.fotos,.grande{gap:8px}.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.c6{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.fotos.pegadas{gap:0}
  .grande{width:100%;margin-left:0}
  dialog img{padding:12px 12px 0}.mandos{padding:6px 16px 10px}
 }
