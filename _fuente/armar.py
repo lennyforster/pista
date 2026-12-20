@@ -82,7 +82,7 @@ def doc(cuerpo,tit,desc,raiz,extra=''): return f'''<!DOCTYPE html>
 <script src="{raiz}sitio.js{V}"></script></body></html>
 '''
 if __name__=='__main__':
-    tareas=[(f,d.name) for d in sorted(ORIG.iterdir()) if d.is_dir() for f in sorted(d.iterdir()) if f.suffix.lower() in('.jpg','.jpeg','.png')]
+    tareas=[] if not ORIG.exists() else [(f,d.name) for d in sorted(ORIG.iterdir()) if d.is_dir() for f in sorted(d.iterdir()) if f.suffix.lower() in('.jpg','.jpeg','.png')]
     with ProcessPoolExecutor(2) as ex: list(ex.map(convertir,tareas))
     shutil.rmtree(SAL,ignore_errors=True); shutil.copytree(R/'estatico',SAL)
     for d in IMG.iterdir():
